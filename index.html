@@ -226,13 +226,22 @@ footer { padding-block: 56px 48px; }
 .foot .logo { margin-bottom: 12px; }
 .copy { margin-top: 36px; color: var(--soft); font-size: 0.85rem; }
 /* Телефоны */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-width: 560px) {
   .nav-in { gap: 8px; padding: 6px 6px 6px 12px; }
-  .logo { font-size: 0.92rem; gap: 8px; }
+  .logo { font-size: min(0.92rem, 4.1vw); gap: 8px; min-width: 0; }
   .logo i { width: 30px; height: 30px; border-radius: 10px; flex-shrink: 0; }
   .logo i svg { width: 19px; height: 19px; }
-  .nav .btn { padding: 10px 14px; font-size: 0.84rem; flex-shrink: 0; }
-  .hero h1 { font-size: clamp(2.1rem, 10.5vw, 2.6rem); }
+  .nav .btn { padding: 10px 3.4vw; font-size: min(0.84rem, 3.7vw); flex-shrink: 0; }
+  .svc { padding-bottom: 118px; min-height: 0; }
+  .svc p { max-width: none; }
+  .svc .art { width: 120px; right: -8px; bottom: -14px; }
+  .s4 { padding-bottom: 28px; }
+  .hero h1 { font-size: min(2.6rem, 10.5vw); }
+  h2, .book-side h2 { font-size: min(2.1rem, 9vw); }
+  .svc h3, .deals h3 { font-size: min(1.6rem, 7.6vw); }
+  .areas span { font-size: min(1.9rem, 8.6vw); }
+  .hero-copy p, .head p { overflow-wrap: break-word; }
   .menu { padding: 22px 20px; border-radius: 26px; }
   .row { flex-wrap: wrap; align-items: flex-end; gap: 4px 10px; padding: 16px 0; }
   .row .name { flex: 1 1 100%; font-size: 1.02rem; }
@@ -240,16 +249,17 @@ footer { padding-block: 56px 48px; }
   .row .val { font-size: 1.15rem; white-space: normal; }
   .foot { grid-template-columns: 1fr 1fr; }
   .foot > div:first-child { grid-column: 1 / -1; }
-  .opeka h3 { max-width: none; padding-right: 64px; font-size: clamp(1.6rem, 8vw, 1.9rem); }
+  .opeka h3 { max-width: none; padding-right: 64px; font-size: min(1.9rem, 8vw); }
   .opeka .cat-peek { width: 92px; right: -18px; top: -18px; }
 }
 @media (max-width: 370px) {
   .nav-in { padding-left: 8px; gap: 6px; }
-  .logo { font-size: 0.76rem; gap: 6px; }
+  .logo { font-size: min(0.76rem, 3.9vw); gap: 6px; }
   .logo i { width: 26px; height: 26px; }
   .logo i svg { width: 16px; height: 16px; }
-  .nav .btn { padding: 8px 10px; font-size: 0.74rem; }
+  .nav .btn { padding: 8px 10px; font-size: min(0.74rem, 3.6vw); }
   .hero h1 .hl::after { left: 0; right: 0; }
+  .foot { grid-template-columns: 1fr; gap: 22px; }
 }
 </style>
 
